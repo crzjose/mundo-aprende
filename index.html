@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f8fc">
+<meta name="description" content="Mundo Aprende: cursos online para descubrir habilidades, desarrollar ideas y avanzar a tu ritmo.">
+<title>Mundo Aprende — Aprende algo que te impulse</title>
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header">
+ <div class="wrap nav">
+  <a class="logo" href="#inicio"><img src="assets/logo.png" alt="Mundo Aprende"><span>Mundo <b>Aprende</b></span></a>
+  <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false">☰</button>
+  <nav id="nav"><a href="#explorar">Explorar</a><a href="#categorias">Categorías</a><a href="#planes">Planes</a><a href="#nosotros">Nosotros</a><a class="nav-button" href="#explorar">Ver cursos <span>↗</span></a></nav>
+ </div>
+</header>
+<main>
+<section class="hero" id="inicio">
+ <div class="wrap hero-layout">
+  <div class="hero-copy">
+   <div class="pill"><i></i> APRENDE A TU PROPIO RITMO</div>
+   <h1>Tu próxima gran idea<br>empieza con <em>aprender.</em></h1>
+   <p>Un espacio para descubrir conocimientos, desarrollar habilidades y convertir tu curiosidad en nuevas oportunidades.</p>
+   <div class="hero-buttons"><a class="button primary" href="#explorar">Explorar cursos <span>→</span></a><a class="button secondary" href="#nosotros"><span class="play">▶</span> Conoce Mundo Aprende</a></div>
+   <div class="hero-trust"><div class="mini-avatars"><span>✦</span><span>✧</span><span>✦</span></div><div><strong>Un mundo de temas por descubrir</strong><small>Aprendizaje flexible, desde donde estés.</small></div></div>
+  </div>
+  <div class="hero-visual">
+   <div class="visual-halo"></div><div class="logo-card"><img src="assets/logo.png" alt="Logotipo Mundo Aprende"></div>
+   <div class="floating-note note-a"><span class="note-icon blue">✧</span><div><b>Descubre algo nuevo</b><small>Todos los días</small></div></div>
+   <div class="floating-note note-b"><span class="note-icon gold">✓</span><div><b>Avanza a tu ritmo</b><small>Tu aprendizaje, tu camino</small></div></div>
+   <span class="spark spark-one">✦</span><span class="spark spark-two">✧</span>
+  </div>
+ </div>
+ <div class="wrap hero-bottom"><span>IDEAS</span><i></i><span>HABILIDADES</span><i></i><span>OPORTUNIDADES</span></div>
+</section>
+
+<section class="quick-stats"><div class="wrap stats-grid"><div><b>01</b><span>Un lugar para comenzar</span></div><div><b>∞</b><span>Curiosidad sin límites</span></div><div><b>24/7</b><span>Aprende cuando puedas</span></div><div><b>✦</b><span>Temas para todos los intereses</span></div></div></section>
+
+<section class="section categories" id="categorias"><div class="wrap">
+ <div class="section-top"><div><span class="overline">ENCUENTRA TU CAMINO</span><h2>¿Qué te gustaría <em>aprender?</em></h2></div><p>Explora diferentes áreas y encuentra el tema que conecte con tus metas.</p></div>
+ <div class="category-grid">
+  <a href="#explorar" class="category c-tech"><span class="cat-symbol">⌘</span><span class="cat-text"><small>01 / DIGITAL</small><b>Tecnología</b><i>Explora herramientas y habilidades digitales</i></span><span class="cat-arrow">↗</span></a>
+  <a href="#explorar" class="category c-business"><span class="cat-symbol">↗</span><span class="cat-text"><small>02 / IDEAS</small><b>Negocios</b><i>Transforma ideas en proyectos</i></span><span class="cat-arrow">↗</span></a>
+  <a href="#explorar" class="category c-creative"><span class="cat-symbol">✳</span><span class="cat-text"><small>03 / EXPRESIÓN</small><b>Creatividad</b><i>Diseña, crea y comunica</i></span><span class="cat-arrow">↗</span></a>
+  <a href="#explorar" class="category c-life"><span class="cat-symbol">◎</span><span class="cat-text"><small>04 / CRECIMIENTO</small><b>Desarrollo personal</b><i>Construye hábitos y nuevas metas</i></span><span class="cat-arrow">↗</span></a>
+ </div>
+</div></section>
+
+<section class="section courses" id="explorar"><div class="wrap">
+ <div class="section-top"><div><span class="overline">APRENDE ALGO NUEVO</span><h2>Cursos para <em>inspirarte.</em></h2></div><p>Una selección inicial de áreas que podrás explorar en Mundo Aprende.</p></div>
+ <div class="course-toolbar"><div class="filters" id="filters"><button class="active" data-filter="all">Todos</button><button data-filter="tech">Tecnología</button><button data-filter="business">Negocios</button><button data-filter="creative">Creatividad</button><button data-filter="life">Desarrollo personal</button></div><span class="course-count">COLECCIÓN DE INICIO</span></div>
+ <div class="course-grid" id="courseGrid">
+  <article class="course-card" data-kind="tech"><div class="course-cover cover-tech"><span class="cover-index">CURSO 01</span><div class="cover-art">⌘</div><span class="cover-label">TECNOLOGÍA</span></div><div class="course-body"><div class="course-meta"><span>TECNOLOGÍA</span><span class="status">Próximamente</span></div><h3>Primeros pasos en el mundo digital</h3><p>Familiarízate con herramientas digitales y descubre nuevas posibilidades.</p><div class="course-foot"><span>Contenido introductorio</span><a href="#contacto" aria-label="Solicitar información">↗</a></div></div></article>
+  <article class="course-card" data-kind="business"><div class="course-cover cover-business"><span class="cover-index">CURSO 02</span><div class="cover-art">↗</div><span class="cover-label">NEGOCIOS</span></div><div class="course-body"><div class="course-meta"><span>NEGOCIOS</span><span class="status">Próximamente</span></div><h3>De una idea a tu primer proyecto</h3><p>Ordena tus ideas y conoce conceptos esenciales para emprender.</p><div class="course-foot"><span>Contenido introductorio</span><a href="#contacto" aria-label="Solicitar información">↗</a></div></div></article>
+  <article class="course-card" data-kind="creative"><div class="course-cover cover-creative"><span class="cover-index">CURSO 03</span><div class="cover-art">✳</div><span class="cover-label">CREATIVIDAD</span></div><div class="course-body"><div class="course-meta"><span>CREATIVIDAD</span><span class="status">Próximamente</span></div><h3>Creatividad y comunicación visual</h3><p>Aprende principios visuales para expresar tus ideas con claridad.</p><div class="course-foot"><span>Contenido introductorio</span><a href="#contacto" aria-label="Solicitar información">↗</a></div></div></article>
+  <article class="course-card" data-kind="life"><div class="course-cover cover-life"><span class="cover-index">CURSO 04</span><div class="cover-art">◎</div><span class="cover-label">DESARROLLO PERSONAL</span></div><div class="course-body"><div class="course-meta"><span>CRECIMIENTO</span><span class="status">Próximamente</span></div><h3>Hábitos para alcanzar tus metas</h3><p>Explora formas prácticas de organizar tu tiempo y tus objetivos.</p><div class="course-foot"><span>Contenido introductorio</span><a href="#contacto" aria-label="Solicitar información">↗</a></div></div></article>
+ </div>
+ <div class="center-action"><span>¿Buscas un tema en particular?</span><a href="#contacto">Cuéntanos qué te gustaría aprender <b>→</b></a></div>
+ <p class="disclaimer">Los cursos de esta muestra son ejemplos de diseño y se deben sustituir por cursos reales antes de publicar.</p>
+</div></section>
+
+<section class="learning"><div class="wrap learning-layout"><div><span class="overline light">SENCILLO. FLEXIBLE. A TU MANERA.</span><h2>Aprender puede<br>ser el comienzo de<br><em>algo extraordinario.</em></h2><p>Avanza paso a paso, descubre nuevos intereses y construye tu propio recorrido de aprendizaje.</p><a href="#planes" class="button white">Conoce los planes <span>→</span></a></div><div class="steps"><div class="step"><b>01</b><div><h3>Elige lo que te interesa</h3><p>Explora las categorías y encuentra un tema para comenzar.</p></div></div><div class="step"><b>02</b><div><h3>Aprende a tu ritmo</h3><p>Dedica tiempo a desarrollar conocimientos y habilidades.</p></div></div><div class="step"><b>03</b><div><h3>Sigue creciendo</h3><p>Continúa descubriendo temas y nuevos objetivos.</p></div></div></div></div></section>
+
+<section class="section plans" id="planes"><div class="wrap"><div class="center-title"><span class="overline">ELIGE TU EXPERIENCIA</span><h2>Un plan para cada <em>etapa.</em></h2><p>Opciones pensadas para acompañarte mientras aprendes.</p></div>
+ <div class="plans-grid">
+  <article class="plan"><span class="plan-kicker">PARA EXPLORAR</span><h3>Gratis</h3><p>Conoce la plataforma y empieza a descubrir.</p><div class="price">$0 <small>MXN</small></div><ul><li>Acceso a cursos gratuitos</li><li>Explorar categorías</li><li>Aprendizaje a tu ritmo</li></ul><a class="plan-btn" href="#contacto">Comenzar <b>→</b></a></article>
+  <article class="plan plan-featured"><span class="ribbon">RECOMENDADO</span><span class="plan-kicker">PARA SEGUIR AVANZANDO</span><h3>Plus</h3><p>Más contenido para ampliar tus conocimientos.</p><div class="price">Por definir <small>MXN / mes</small></div><ul><li>Beneficios del plan Gratis</li><li>Acceso a cursos Plus</li><li>Contenido adicional según catálogo</li></ul><a class="plan-btn filled" href="#contacto">Me interesa <b>→</b></a></article>
+  <article class="plan"><span class="plan-kicker">PARA PROFUNDIZAR</span><h3>Premium</h3><p>Una experiencia ampliada para estudiantes constantes.</p><div class="price">Por definir <small>MXN / mes</small></div><ul><li>Beneficios del plan Plus</li><li>Acceso a cursos Premium</li><li>Beneficios especiales por definir</li></ul><a class="plan-btn" href="#contacto">Conocer Premium <b>→</b></a></article>
+ </div><p class="disclaimer">Los precios y beneficios pendientes deben confirmarse antes de ofrecer o cobrar cualquier plan. Esta web no procesa pagos.</p>
+</div></section>
+
+<section class="about section" id="nosotros"><div class="wrap about-layout"><div class="about-mark"><img src="assets/logo.png" alt="Mundo Aprende"><span>APRENDE · DESCUBRE · CRECE</span></div><div><span class="overline">SOBRE MUNDO APRENDE</span><h2>El conocimiento<br>no tiene <em>fronteras.</em></h2><p>Mundo Aprende nace con una idea sencilla: hacer que aprender sea una experiencia cercana, flexible y llena de posibilidades. Aquí podrás encontrar contenidos de distintas áreas y avanzar a tu manera.</p><div class="about-values"><span>✦ Curiosidad</span><span>✦ Aprendizaje</span><span>✦ Crecimiento</span></div></div></div></section>
+
+<section class="contact" id="contacto"><div class="wrap contact-box"><div><span class="overline light">EMPIEZA HOY</span><h2>Tu próximo aprendizaje<br>te está <em>esperando.</em></h2><p>¿Tienes dudas o quieres conocer los próximos cursos? Escríbenos.</p></div><a class="button white" id="whatsappLink" href="#">Contactar por WhatsApp <span>↗</span></a></div></section>
+
+<section class="section faq"><div class="wrap faq-layout"><div><span class="overline">TE AYUDAMOS A COMENZAR</span><h2>Preguntas <em>frecuentes.</em></h2></div><div class="faq-items"><details><summary>¿Cómo puedo inscribirme?</summary><p>Consulta el catálogo y comunícate con Mundo Aprende para conocer la disponibilidad y el proceso de inscripción.</p></details><details><summary>¿Hay cursos gratuitos?</summary><p>La plataforma contempla cursos gratuitos y planes de pago. La disponibilidad se indicará en cada curso cuando el catálogo esté listo.</p></details><details><summary>¿Cómo puedo pagar un plan?</summary><p>Los métodos de pago se anunciarán cuando estén configurados. Esta página de presentación no solicita ni almacena datos bancarios.</p></details><details><summary>¿Puedo aprender desde mi celular?</summary><p>Sí. El diseño se adapta a celulares, tabletas y computadoras. El formato de cada curso dependerá del contenido publicado.</p></details></div></div></section>
+</main>
+<footer><div class="wrap footer-top"><a class="logo" href="#inicio"><img src="assets/logo.png" alt=""><span>Mundo <b>Aprende</b></span></a><p>Un mundo de conocimiento por descubrir.</p><div class="footer-nav"><a href="#explorar">Cursos</a><a href="#planes">Planes</a><a href="#faq">Ayuda</a></div></div><div class="wrap footer-bottom"><span>© <span id="year"></span> Mundo Aprende. Todos los derechos reservados.</span><a href="#inicio">Volver arriba ↑</a></div></footer>
+<script src="script.js"></script>
+</body></html>
